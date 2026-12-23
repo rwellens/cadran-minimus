@@ -1,0 +1,14 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png"/>
+    <!-- Sized for a 416 px screen. -->
+    <bitmap id="Bulb" filename="bulb.png"/>
+    <bitmap id="BulbNight" filename="bulb_nuit.png"/>
+    <bitmap id="Robot" filename="robot.png"/>
+    <bitmap id="RobotNight" filename="robot_nuit.png"/>
+    <bitmap id="Heart" filename="heart.png"/>
+    <bitmap id="Sunrise" filename="sunrise.png"/>
+    <bitmap id="Sunset" filename="sunset.png"/>
+    <bitmap id="Floors" filename="floors.png"/>
+    <bitmap id="Steps" filename="steps.png"/>
+    <bitmap id="Recovery" filename="recovery.png"/>
+</drawables>
