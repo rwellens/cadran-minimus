@@ -18,7 +18,7 @@ Minimus est un cadran Garmin Connect IQ pour les écrans AMOLED de 416 px de l'e
 
 ## Données
 
-Le cadran affiche la fréquence cardiaque, les étages gravis, les pas, le temps de récupération et la batterie. Pour les horaires solaires, il utilise la position GPS d'activité, à défaut celle de la station météo ou la dernière position enregistrée.
+Le cadran affiche la fréquence cardiaque, les étages gravis, les pas, le temps de récupération et la batterie. Pour les horaires solaires, il utilise la position météo si elle a moins de trois heures, sinon le GPS d'activité s'il a bougé, sinon la dernière position enregistrée. Le calcul est refait toutes les 30 minutes, pour suivre un trajet.
 
 ## Illustrations
 
